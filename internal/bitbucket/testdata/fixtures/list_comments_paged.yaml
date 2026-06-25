@@ -8,7 +8,7 @@ interactions:
           proto_minor: 1
           content_length: 0
           host: api.bitbucket.org
-          url: https://api.bitbucket.org/2.0/repositories/demo-ws/demo-repo/pullrequests/1/comments?pagelen=50&page=1
+          url: https://api.bitbucket.org/2.0/repositories/demo-ws/demo-repo/pullrequests/1/comments?pagelen=50&page=1&fields=%2Bvalues.resolution.user.display_name
           method: GET
           headers:
               Accept:
@@ -54,7 +54,7 @@ interactions:
           proto_minor: 1
           content_length: 0
           host: api.bitbucket.org
-          url: https://api.bitbucket.org/2.0/repositories/demo-ws/demo-repo/pullrequests/1/comments?pagelen=50&page=2
+          url: https://api.bitbucket.org/2.0/repositories/demo-ws/demo-repo/pullrequests/1/comments?pagelen=50&page=2&fields=%2Bvalues.resolution.user.display_name
           method: GET
           headers:
               Accept:
